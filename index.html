@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imanara Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: formal, calm, plain-spoken; a legal page people can actually read.
+IDEA: the app's own printed leaflet: deep green cover band, gold rule, then a well-set memo.
+PICTURE: a short "at a glance" panel stating what is and is not collected.
+COLOUR and TYPE: Imanara green #0F5C4D with gold #C9A227 accent on white; Source Serif 4 titles, Source Sans 3 body.
+LAYOUT: one readable column, section links row, summary first, details under headings that state their point.
+*/
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1715);--ink:light-dark(#18211f,#e6ece9);--muted:light-dark(#55625e,#a3b2ad);
+  --green:light-dark(#0F5C4D,#0F5C4D);--gold:light-dark(#9c7a12,#d8b443);--line:light-dark(#dfe6e3,#24332f);
+  --panel:light-dark(#f3f7f5,#13211e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+.cover{background:var(--green);color:#fff;padding:clamp(36px,6vw,72px) max(5vw,16px) clamp(28px,4vw,48px);border-bottom:4px solid #C9A227}
+.cover .in,.band .in{max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px/1 "Source Serif 4",serif;color:#e9cf73;letter-spacing:.5px}
+.brand svg{flex:none}
+h1{font:700 clamp(34px,5vw,48px)/1.08 "Source Serif 4",serif;margin:22px 0 10px;text-wrap:balance}
+.meta{color:#d3e4de;font-size:15px;margin:0}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.scroll{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:15px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.scroll a{color:var(--green);text-decoration:none;font-weight:600}
+:root[data-theme=dark] .scroll a,.dk .scroll a{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .scroll a,:root:not([data-theme=light]) a{color:var(--gold)}}
+a{color:var(--green)}
+:root[data-theme=dark] a{color:var(--gold)}
+.glance{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin:28px 0 8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px}
+.glance h2{grid-column:1/-1;margin:0;font-size:22px}
+.glance h3{font:600 15px/1.3 "Source Sans 3",sans-serif;margin:0 0 6px;color:var(--muted)}
+.glance ul{margin:0;padding-inline-start:20px}
+.glance li{margin:3px 0}
+h2{font:700 26px/1.2 "Source Serif 4",serif;margin:40px 0 10px;color:var(--ink)}
+p,li{max-width:70ch}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted)}
+code{font-size:14px;overflow-wrap:anywhere}
+.contact{font-size:19px;font-weight:600}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:48px;padding-top:18px}
+@media(max-width:600px){.glance{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="cover"><div class="in">
+  <div class="brand">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0b4a3e" stroke="#C9A227" stroke-width="1.5"/><path d="M17 6c2.6 2.4 3.4 4.6 3.4 6.4H13.6C13.6 10.6 14.4 8.4 17 6z" fill="#e9cf73"/><rect x="14.2" y="12.4" width="5.6" height="13" fill="#e9cf73"/><rect x="11.5" y="25.4" width="11" height="2.6" rx="1" fill="#e9cf73"/></svg>
+    Imanara
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Imanara, by Ramsyntra Technologies · Effective 3 December 2026</p>
+</div></header>
+
+<main class="band"><div class="in">
+  <nav class="scroll" aria-label="Sections">
+    <a href="#summary">Summary</a><a href="#location">Location</a><a href="#internet">Internet requests</a><a href="#device">On your device</a><a href="#permissions">Permissions</a><a href="#children">Children</a><a href="#security">Security</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+  </nav>
+
+  <section class="glance" id="summary" aria-labelledby="sum-h">
+    <h2 id="sum-h">In short: we collect nothing about you</h2>
+    <div>
+      <h3>Imanara does not</h3>
+      <ul>
+        <li>ask you to create an account or sign in</li>
+        <li>collect, store or sell personal data on any server</li>
+        <li>show ads or use analytics, tracking or crash-reporting tools</li>
+        <li>share anything with advertisers or data brokers</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Imanara does</h3>
+      <ul>
+        <li>use your location on your phone, only to work out prayer times, Qibla and the Hijri date</li>
+        <li>download Quran, tafseer, hadith, audio and metal prices from public content services</li>
+        <li>keep your settings and progress on your phone only</li>
+      </ul>
+    </div>
+  </section>
+
+  <p>Imanara is a free Islamic app for the Quran, translations and tafseer, hadith, du'as, prayer times and tracking, the Hijri calendar, Qibla direction and zakat. This policy explains what information the app uses and where it goes. Ramsyntra Technologies ("we") runs no server for the app and receives no information from it.</p>
+
+  <h2 id="location">Your location stays on your phone</h2>
+  <p>If you allow it, Imanara reads your location while the app is open. It is used on your phone to:</p>
+  <ul>
+    <li>calculate the five daily prayer times and schedule prayer notifications;</li>
+    <li>show the Qibla direction and distance to the Ka'bah;</li>
+    <li>find your country, so the Hijri date follows the calendar used where you live.</li>
+  </ul>
+  <p>To show the name of your town, the app uses your phone's built-in place lookup (provided by Apple on iPhone and Google on Android under their own privacy policies). Your last known location is saved on your phone so prayer times work offline. It is never sent to us. Imanara does not use location in the background. You can refuse or withdraw location access at any time in your phone's settings; the app then uses a default city, which you can change.</p>
+  <p>The Qibla compass reads your phone's compass sensor while the Qibla screen is open. Nothing from it is stored or sent.</p>
+
+  <h2 id="internet">Internet requests go only to content services</h2>
+  <p>To load content, the app makes ordinary HTTPS requests to the public services below. Like any website, these services can see your device's IP address and which item was requested (for example, which surah). The app sends no name, account, device ID, advertising ID or location with these requests.</p>
+  <table class="stack">
+    <thead><tr><th>Service</th><th>Used for</th></tr></thead>
+    <tbody>
+      <tr><td><code>api.alquran.cloud</code></td><td>Quran text and translations</td></tr>
+      <tr><td><code>cdn.jsdelivr.net</code></td><td>Tafseer and hadith collections (open-source data hosted on GitHub)</td></tr>
+      <tr><td><code>cdn.islamic.network</code></td><td>Quran recitation audio</td></tr>
+      <tr><td><code>api.gold-api.com</code></td><td>Current gold and silver prices for the zakat calculator</td></tr>
+      <tr><td><code>open.er-api.com</code></td><td>Currency exchange rates for the zakat calculator</td></tr>
+    </tbody>
+  </table>
+  <p>The figures you enter in the zakat calculator are never sent anywhere; only the price lookups above are made.</p>
+
+  <h2 id="device">What is saved on your phone</h2>
+  <p>The following are stored only in the app's private storage on your phone: your language and other settings, bookmarks and reading position, your prayer tracker, the amounts in the zakat calculator, your last location, and downloaded content kept for offline use. We cannot see any of it. Deleting the app removes all of it. Imanara does not back this data up to any server of ours.</p>
+
+  <h2 id="permissions">Permissions the app asks for</h2>
+  <table class="stack">
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Location (while using the app)</td><td>Prayer times, Qibla and the local Hijri date</td></tr>
+      <tr><td>Notifications</td><td>Adhan and reminders at prayer times. These are scheduled on your phone; there is no push server.</td></tr>
+      <tr><td>Audio playback</td><td>Recitation and adhan, including while the screen is locked</td></tr>
+    </tbody>
+  </table>
+  <p>The app does not use your camera, microphone, contacts, photos or files.</p>
+
+  <h2 id="children">Suitable for all ages</h2>
+  <p>Imanara is suitable for children and adults. Because it collects no personal data from anyone, it collects none from children.</p>
+
+  <h2 id="security">Security</h2>
+  <p>All internet requests use encrypted HTTPS connections. Since no personal data leaves your phone to us, there is no account or database of users that could be breached.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If the app's handling of information changes, we will update this page and its effective date before the change reaches the app. Significant changes will also be mentioned in the app's release notes.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions about this policy or the app's privacy can be sent to Ramsyntra Technologies at:</p>
+  <p class="contact"><a href="mailto:rahib@ramsyntra.com">rahib@ramsyntra.com</a></p>
+
+  <footer>© 2026 Ramsyntra Technologies. Imanara is free, with no ads and no in-app purchases.</footer>
+</div></main>
+</body>
+</html>
